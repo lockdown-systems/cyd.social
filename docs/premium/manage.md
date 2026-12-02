@@ -23,3 +23,9 @@ From the Cyd Dashboard, click the **Manage Payment Method** button to update you
 ## Download Receipts
 
 If you scroll down to the bottom of the Cyd Dashboard, you can find all of your receipts available for download.
+
+## Update Email Address
+
+To update your email address, click **Settings**.
+
+On the Settings page, enter a new email address and click **Update email address**. Your new email address will receive an email with a 6-digit verification code. Enter that and click **Verify**.
